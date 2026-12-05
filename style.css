@@ -468,3 +468,91 @@ body {
         font-size: 14px;
     }
 }
+/* =========================================
+   8. تنسيق الأسئلة المقالية (Essay Mode)
+   ========================================= */
+.essay-input {
+    width: 100%;
+    min-height: 115px;
+    background: rgba(0, 0, 0, 0.45);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 14px 16px;
+    color: var(--text-main);
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+    direction: rtl;
+    text-align: right;
+    resize: vertical;
+    outline: none;
+    transition: 0.25s;
+}
+
+.essay-input:focus {
+    border-color: var(--neon-cyan);
+    box-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
+}
+
+.essay-reveal-btn {
+    width: 100%;
+    background: rgba(0, 229, 255, 0.14);
+    border: 1px solid rgba(0, 229, 255, 0.45);
+    color: var(--neon-cyan);
+    padding: 14px;
+    border-radius: 16px;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.essay-reveal-btn:hover {
+    background: rgba(0, 229, 255, 0.24);
+    transform: translateY(-2px);
+}
+
+.essay-grade-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.essay-grade-btn {
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+    border: 1px solid var(--glass-border);
+    background: rgba(0, 0, 0, 0.35);
+    color: #fff;
+    transition: 0.2s;
+}
+
+.essay-grade-btn.grade-pass:hover:not(:disabled),
+.essay-grade-btn.selected-pass {
+    background: rgba(0, 230, 118, 0.18);
+    border-color: #00e676;
+    color: #00e676;
+}
+
+.essay-grade-btn.grade-fail:hover:not(:disabled),
+.essay-grade-btn.selected-fail {
+    background: rgba(255, 42, 117, 0.18);
+    border-color: var(--rose-aura);
+    color: var(--rose-aura);
+}
+
+.essay-grade-btn:disabled {
+    cursor: default;
+    opacity: 0.55;
+}
+
+.essay-grade-btn.selected-pass:disabled,
+.essay-grade-btn.selected-fail:disabled {
+    opacity: 1;
+}
