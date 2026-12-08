@@ -22,7 +22,7 @@
 
             const examCards = document.querySelectorAll('.card-exam');
 
-            const subtitle = document.getElementById('dashboard-subtitle');
+             subtitle = document.getElementById('dashboard-subtitle');
 
 
 
@@ -253,6 +253,11 @@
     exp: "عبارة صحيحة؛ فالنقل البري بالشاحنات يوفر مرونة عالية في الوصول إلى معظم المواقع وتقديم خدمة من الباب إلى الباب."
   }]
         const lastYearQuestions = [{ q: "اكتب سؤال العام الماضي هنا؟", c: ["الاختيار الأول", "الاختيار الثاني", "الاختيار الثالث", "الاختيار الرابع"], a: 2, exp: "الشرح هنا" }];
+
+         const essayQuestions = [
+    // حط هنا الأسئلة المقالية بتاعتك
+];
+
 
         const generalQuestions = [ {
 q: "من فوائد اللوجستيات تحسين جودة المنتجات وزيادة الكفاءة التشغيلية.",
@@ -1170,7 +1175,7 @@ exp: ""
             else if (type === 'lastYear') { activeQuiz = lastYearQuestions; document.getElementById('quiz-title').innerText = "العام الماضي"; }
 
             else if (type === 'general') { activeQuiz = generalQuestions; document.getElementById('quiz-title').innerText = "بنك الكويز"; }
-
+             else if (type === 'essay') { activeQuiz = essayQuestions; document.getElementById('quiz-title').innerText = "أسئلة المقالي"; }
             
 
             currentIndex = 0; correctAnswers = 0; wrongAnswers = 0;
