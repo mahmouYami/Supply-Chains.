@@ -1246,6 +1246,13 @@ exp: ""
 
 
         function renderQuestion() {
+         if (currentIndex === 0 && activeQuiz.length > 0) {
+                activeQuiz = [...activeQuiz];
+                for (let i = activeQuiz.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [activeQuiz[i], activeQuiz[j]] = [activeQuiz[j], activeQuiz[i]];
+                }
+            }
             hasAnswered = false;
             document.getElementById('btn-next').style.display = 'none';
             document.getElementById('explanation-box').style.display = 'none';
