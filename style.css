@@ -561,3 +561,40 @@ body {
 .essay-grade-btn.selected-fail:disabled {
     opacity: 1;
 }
+/* =========================================
+   تحسين العرض والمساحات على شاشات الموبايل
+   ========================================= */
+@media (max-width: 600px) {
+    body {
+        padding: 8px; /* تقليل هامش الشاشة الخارجي */
+    }
+
+    .page-container {
+        max-width: 100%; /* استغلال عرض الشاشة بالكامل */
+    }
+
+    .glass-container {
+        padding: 14px 10px; /* تقليل الحشو الداخلي للحاوية الكبيرة */
+        border-radius: 18px;
+    }
+
+    .accordion-header {
+        padding: 14px 12px;
+        font-size: 14px;
+    }
+
+    .accordion-item.active .accordion-content {
+        padding: 10px 8px; /* توسيع مساحة المحتوى جوه الأكورديون */
+    }
+
+    .summary-card {
+        padding: 12px 10px !important; /* توسيع مساحة الكلام جوه كل كارت */
+        margin-bottom: 10px !important;
+    }
+
+    .summary-card p,
+    .summary-card li {
+        font-size: 13.5px !important;
+        line-height: 1.75 !important;
+    }
+}
